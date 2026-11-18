@@ -25,7 +25,7 @@ talkmap_link             : false #change to true to add link to talkmap on talks
 # Set enabled to false to hide the background color on the homepage.
 homepage_background:
   enabled               : true
-  color                 : "#f5f7fa" # any valid CSS color
+  color                 : "#FFF2E2" # any valid CSS color
 
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
