@@ -156,7 +156,6 @@ ________________________________________________________________________________
                    [<a href="https://www.sciencedirect.com/science/article/pii/S0031320326008617">Paper</a>][<a href="">Code</a>]
                     </td>
                </tr>
-             
                <tr>
                     <td width="40%">
                         <img width="320" src="../images/cvpr262.png" border="0">
