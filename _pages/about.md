@@ -53,7 +53,7 @@ ________________________________________________________________________________
 </h3>
 <div class="scroll-container">
   <div class="mini">
-    <ul>   
+    <ul> 
   <li> <strong>[Dec 2026]</strong> One paper about 3D scene understanding is accepted by AAAI 2027!</li>
   <li> <strong>[Aug 2026]</strong> One paper about 3D scene understanding is accepted by TITS!</li>
   <li> <strong>[Jul 2026]</strong> one paper about multi-modal learning is accepted by ACMMM 2026!</li>
