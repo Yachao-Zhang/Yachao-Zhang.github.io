@@ -55,6 +55,7 @@ ________________________________________________________________________________
   <div class="mini">
     <ul> 
   <li> <strong>[Dec 2026]</strong> One paper about 3D scene understanding is accepted by AAAI 2027!</li>
+  <li> <strong>[Nov 2026]</strong> One paper about 3D Grounding is accepted by Information Fusion!</li>
   <li> <strong>[Aug 2026]</strong> One paper about 3D scene understanding is accepted by TITS!</li>
   <li> <strong>[Jul 2026]</strong> one paper about multi-modal learning is accepted by ACMMM 2026!</li>
   <li> <strong>[May 2026]</strong> One paper about 3D Grounding are accepted by PR!</li>
