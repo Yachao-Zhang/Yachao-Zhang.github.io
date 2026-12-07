@@ -114,6 +114,34 @@ ________________________________________________________________________________
 <font face="helvetica, ariel, &#39;sans serif&#39;">
         <table cellspacing="0" cellpadding="0" class="noBorder">
            <tbody>
+           <tr>
+                <td width="40%">
+                <img width="320" src="../images/AAAI2027.png" border="0">
+                </td>
+                    <td>
+                        <b>Non-Parametric Unified Cross-Domain 3D Semantic Segmentation</b>
+                    <br>
+                      Jialong Zhang, <strong>Yachao Zhang📧</strong>, Jinpeng Jiang, Yanyun Qu📧.
+                    <br>
+                    <em>AAAI 2027 </em>
+                    <br>
+                   [<a href="">Paper</a>][<a href="">Code</a>] 
+                    </td>
+               </tr>
+           <tr>
+                <td width="40%">
+                        <img width="320" src="../images/TITS.png" border="0">
+                </td>
+                    <td>
+                        <b>Images Assist You More: Cross-Modal Self-Supervised Learning for Autonomous Driving LiDAR Point Clouds</b>
+                    <br>
+                      Yao Wu, Jianxiang Xie, Zhengyu Li, </strong>Yachao Zhang📧<strong>, Yanyun Qu📧.
+                    <br>
+                    <em>IEEE Transactions on Intelligent Transportation Systems </em>
+                    <br>
+                   [<a href="https://ieeexplore.ieee.org/document/11796564">Paper</a>][<a href="">Code</a>]
+                    </td>
+               </tr>
              <tr>
                     <td width="40%">
                         <img width="320" src="../images/PR26.png" border="0">
