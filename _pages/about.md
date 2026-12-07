@@ -129,11 +129,11 @@ ________________________________________________________________________________
                     </td>
                </tr>
            <tr>
-                    <td width="40%">
+                <td width="40%">
                         <img width="320" src="../images/TITS.png" border="0">
-                            </td>
+                </td>
                     <td>
-                            <b>Images Assist You More: Cross-Modal Self-Supervised Learning for Autonomous Driving LiDAR Point Clouds</b>
+                        <b>Images Assist You More: Cross-Modal Self-Supervised Learning for Autonomous Driving LiDAR Point Clouds</b>
                     <br>
                       Yao Wu, Jianxiang Xie, Zhengyu Li, </strong>Yachao Zhang📧<strong>, Yanyun Qu📧.
                     <br>
