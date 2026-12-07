@@ -115,11 +115,11 @@ ________________________________________________________________________________
         <table cellspacing="0" cellpadding="0" class="noBorder">
            <tbody>
            <tr>
-                    <td width="40%">
-                        <img width="320" src="../images/AAAI2027.png" border="0">
-                            </td>
+                <td width="40%">
+                <img width="320" src="../images/AAAI2027.png" border="0">
+                </td>
                     <td>
-                            <b>Non-Parametric Unified Cross-Domain 3D Semantic Segmentation</b>
+                        <b>Non-Parametric Unified Cross-Domain 3D Semantic Segmentation</b>
                     <br>
                       Jialong Zhang, <strong>Yachao Zhang📧</strong>, Jinpeng Jiang, Yanyun Qu📧.
                     <br>
