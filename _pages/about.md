@@ -135,7 +135,7 @@ ________________________________________________________________________________
                     <td>
                         <b>Images Assist You More: Cross-Modal Self-Supervised Learning for Autonomous Driving LiDAR Point Clouds</b>
                     <br>
-                      Yao Wu, Jianxiang Xie, Zhengyu Li, </strong>Yachao Zhang📧<strong>, Yanyun Qu📧.
+                      Yao Wu, Jianxiang Xie, Zhengyu Li, <strong>Yachao Zhang📧</strong>, Yanyun Qu📧.
                     <br>
                     <em>IEEE Transactions on Intelligent Transportation Systems </em>
                     <br>
